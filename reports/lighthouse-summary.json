@@ -1,0 +1,22 @@
+[
+  {
+    "view": "reels",
+    "score": 1,
+    "failures": []
+  },
+  {
+    "view": "copilot",
+    "score": 1,
+    "failures": []
+  },
+  {
+    "view": "chat",
+    "score": 1,
+    "failures": []
+  },
+  {
+    "view": "chat-mobile",
+    "score": 1,
+    "failures": []
+  }
+]

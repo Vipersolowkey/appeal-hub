@@ -1,0 +1,67 @@
+{
+  "version": 1,
+  "trust": "untrusted-data",
+  "tools": [
+    {
+      "name": "queryEvidenceTelemetry",
+      "readOnlyHint": true,
+      "inputSchema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "reelId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          }
+        },
+        "required": ["reelId"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "compareBanTimeline",
+      "readOnlyHint": true,
+      "inputSchema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "reelId": {
+            "type": "string",
+            "minLength": 1,
+            "maxLength": 80
+          }
+        },
+        "required": ["reelId"],
+        "additionalProperties": false
+      }
+    },
+    {
+      "name": "draftCommunityAppeal",
+      "readOnlyHint": false,
+      "inputSchema": {
+        "$schema": "https://json-schema.org/draft/2020-12/schema",
+        "type": "object",
+        "properties": {
+          "reelIds": {
+            "minItems": 1,
+            "maxItems": 8,
+            "type": "array",
+            "items": {
+              "type": "string",
+              "minLength": 1,
+              "maxLength": 80
+            }
+          },
+          "message": {
+            "type": "string",
+            "minLength": 10,
+            "maxLength": 2000
+          }
+        },
+        "required": ["reelIds", "message"],
+        "additionalProperties": false
+      }
+    }
+  ]
+}

@@ -1,0 +1,27 @@
+{
+  "checkedAt": "2026-12-17T14:22:39.662Z",
+  "envFilePresent": false,
+  "missingClientFields": [
+    "VITE_FIREBASE_API_KEY",
+    "VITE_FIREBASE_AUTH_DOMAIN",
+    "VITE_FIREBASE_PROJECT_ID",
+    "VITE_PUSHER_KEY",
+    "VITE_PUSHER_CLUSTER"
+  ],
+  "missingRuntimeFields": [
+    "MONGODB_URI",
+    "VOTER_HASH_SECRET",
+    "FIREBASE_PROJECT_ID",
+    "PUSHER_APP_ID",
+    "PUSHER_KEY",
+    "PUSHER_SECRET",
+    "PUSHER_CLUSTER",
+    "APP_ORIGIN"
+  ],
+  "runtimeValidationError": "Invalid/missing environment fields: MONGODB_URI, VOTER_HASH_SECRET, FIREBASE_PROJECT_ID",
+  "dockerDaemonAvailable": false,
+  "deployed": false,
+  "hostingDestination": "not supplied",
+  "liveFirebaseVerified": false,
+  "livePusherVerified": false
+}

@@ -1,0 +1,5 @@
+User-agent: *
+Disallow: /api/
+Allow: /llms.txt
+Allow: /tools.json
+# This policy is advisory; authorization is enforced server-side.

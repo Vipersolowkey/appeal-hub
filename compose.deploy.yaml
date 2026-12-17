@@ -1,0 +1,21 @@
+services:
+  web:
+    build:
+      context: .
+      args:
+        VITE_FIREBASE_API_KEY: ${VITE_FIREBASE_API_KEY:?Required public Firebase build field}
+        VITE_FIREBASE_AUTH_DOMAIN: ${VITE_FIREBASE_AUTH_DOMAIN:?Required Firebase auth domain}
+        VITE_FIREBASE_PROJECT_ID: ${VITE_FIREBASE_PROJECT_ID:?Required Firebase project}
+        VITE_PUSHER_KEY: ${VITE_PUSHER_KEY:?Required public Pusher key}
+        VITE_PUSHER_CLUSTER: ${VITE_PUSHER_CLUSTER:?Required Pusher cluster}
+    env_file: .env
+    environment:
+      NODE_ENV: production
+      PORT: "3001"
+      APP_ORIGIN: ${APP_ORIGIN:?Required HTTPS application origin}
+      TRUST_PROXY_HOPS: ${TRUST_PROXY_HOPS:-1}
+    ports:
+      - "127.0.0.1:3001:3001"
+    restart: unless-stopped
+    init: true
+    stop_grace_period: 15s

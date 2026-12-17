@@ -1,0 +1,23 @@
+{
+  "webmcp": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "documentModelContext": false,
+    "navigatorModelContext": false
+  },
+  "emptyFilter": true,
+  "endorseAndDuplicate": true,
+  "draftCancelled": true,
+  "draftConfirmed": true,
+  "literalUntrustedChat": true,
+  "roomIsolation": true,
+  "mobileDrawer": true,
+  "nativeVideoPlaybackAndPause": true,
+  "websocket": {
+    "server": "local Pusher-protocol fixture, NOT Pusher cloud",
+    "messages": 25,
+    "connections": 1,
+    "closed": 1
+  },
+  "pageErrors": [],
+  "status": "passed"
+}

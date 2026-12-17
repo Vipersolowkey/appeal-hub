@@ -1,0 +1,26 @@
+{
+  "checkedAt": "2026-12-17T14:37:49.565Z",
+  "native": {
+    "userAgent": "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) HeadlessChrome/158.0.0.0 Safari/537.36",
+    "secureContext": true,
+    "documentModelContext": "undefined",
+    "navigatorModelContext": "undefined"
+  },
+  "fallback": {
+    "status": "passed",
+    "cancelledTicketCommitStatus": 403,
+    "commitsAfterCancel": 0,
+    "commitsAfterApproval": 1,
+    "injectionRenderedAsText": true
+  },
+  "adapterFixture": {
+    "status": "passed",
+    "kind": "TEST DOUBLE, not native WebMCP",
+    "registeredTools": 3,
+    "interactionCalls": 2,
+    "refusalBlocked": true,
+    "approvalSavedOnlyDraft": true
+  },
+  "pageErrors": [],
+  "status": "passed"
+}

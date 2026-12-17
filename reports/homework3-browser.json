@@ -1,0 +1,74 @@
+{
+  "checkedAt": "2026-12-17T14:38:44.092Z",
+  "sendRetry": {
+    "sameClientId": true,
+    "preservedText": true
+  },
+  "bubbleContrast": {
+    "foreground": "rgb(240, 245, 250)",
+    "background": "rgb(38, 56, 73)",
+    "ratio": 10.9766326769928
+  },
+  "roomIsolation": true,
+  "responsive": {
+    "breakpoints": [
+      599,
+      600,
+      601
+    ],
+    "mobileWidth": 390,
+    "drawerKeyboard": true,
+    "minimumTarget": 44,
+    "targets": [
+      {
+        "name": "EEVIDENCE ROOMCOMMUNITY REVIEW WORKSPACE",
+        "width": 141.421875,
+        "height": 44
+      },
+      {
+        "name": "Đăng xuất · Demo reviewer",
+        "width": 151.625,
+        "height": 44
+      },
+      {
+        "name": "☰ Không gian làm việc",
+        "width": 195.671875,
+        "height": 46
+      },
+      {
+        "name": "Community Appeal Hub#JusticeForHimassTanVuu",
+        "width": 354,
+        "height": 77.265625
+      },
+      {
+        "name": "Hẹn Hò Nhưng Không YêuKhiem & Huong Giang · t",
+        "width": 354,
+        "height": 77.265625
+      },
+      {
+        "name": "Tải lại",
+        "width": 64.109375,
+        "height": 44
+      }
+    ]
+  },
+  "steadyConnection": {
+    "messages": 25,
+    "duplicateIgnored": true,
+    "connections": 1,
+    "reloadConnections": 1,
+    "hook": "real React useChat"
+  },
+  "reconnect": {
+    "newConnectionsAfterIntentionalDisconnect": 1,
+    "historyReconciled": true
+  },
+  "cleanup": {
+    "connections": 3,
+    "closed": 3,
+    "subscriptions": 3,
+    "server": "local Pusher protocol fixture, NOT cloud"
+  },
+  "pageErrors": [],
+  "status": "passed"
+}
